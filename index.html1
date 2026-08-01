@@ -1,0 +1,51 @@
+ <p>
+        Good Coffee. Good Vibes. Empowered Girls
+    </p>
+    <p>
+        A cozy place for girls to relax, study, and enjoy the perfect cup of coffee.
+    </p>
+    <main>
+        <div class="drink-image">
+            <img src="coffee shop 1.png" alt="Pink coffee latte">
+            <img src="coffee shop 2.png" alt=" Girls Boss Mocha">
+
+        
+        </div>
+    </main>
+
+    <main>
+        <button>
+            Visit Us
+            <address>
+                123 Coffee Lane Girly City, GC 12345
+                (720)123-4567
+            </address>
+        </button>
+        <button>
+            Follow Us 
+            <code>
+                Instgram: Girls Coffee Shop
+                Facebook: Girls Coffee Shop
+                Tiktok: Girls Coffee Shop
+            </code>
+        </button>
+        <button>
+            Girls Supporting GIrls
+            <code>
+                We believe in community, 
+                kindness, and lifiting each other up
+            </code>
+        </button>
+
+        <button>
+            Made with love
+            <code>
+                Every cup is made with care and passion.
+            </code>
+        </button>
+    </main>
+    <footer>
+        2024 Girls Coffee Shop. All Rights Reserved
+    </footer>
+
+    <script src="script.js"></script>
